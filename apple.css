@@ -1,0 +1,297 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.introduction{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    background: black;
+    padding: 20px;
+}
+.logo img{
+    height: 100px;
+    width: 100px;
+}
+
+nav{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-left: auto;
+}
+
+nav a{
+    text-decoration: none;
+    color: grey;
+    font-size: 30px;
+}
+
+.button button{
+    background: rgba(17, 164, 17, 0.9);
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.i {
+    color: gray;
+    font-size: 30px;
+}
+
+.input input{
+    background: rgb(48, 47, 47);
+    color: rgb(173, 170, 170);
+    border: none;
+    margin: 20px;
+    padding: 20px 5px;
+    border-radius: 10px;
+}
+
+main{
+    display: flex;
+    gap: 10px;
+    background: black;
+    height: 100vh;
+}
+
+.container{
+    flex: 1;
+    min-width: 0;
+}
+
+.card img{
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.cards {
+    display: flex;
+    margin: 10px;
+    gap: 40px;
+    overflow-x:auto;
+    overflow-y: auto;
+}
+
+.card {
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+.card:hover{
+    background: #282828;
+    transform: translateY(-4px);
+}
+
+.card h3{
+     display: flex;
+    justify-content: center;
+    color: white;
+    font-weight: 50;
+}
+
+.trending h2{
+    color: white;
+    font-weight: 100;
+    font-size: 50px;
+}
+
+.trending {
+    background: linear-gradient(to bottom, #3a3a3a, #121212, #000); 
+    min-height: auto;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.your-lib{
+    background: #121212;
+    color: white;
+    height: 100vh;
+    width: 320px;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.part{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.create {
+    background: #1f1e1e; 
+    height: 100px;
+    width: 250px;
+    border-radius: 10px;
+    margin-top: 50px;
+    padding: 40px;
+}
+
+.create h2,h5,button{
+    padding: 5px;
+}
+
+.create button{
+    padding: 10px;
+    border-radius: 20px;
+    font-weight: 600;
+    border: none;
+}
+
+.let {
+    background: #1f1e1e; 
+    height: 100px;
+    width: 250px;
+    border-radius: 10px;
+    margin-top: 50px;
+    padding: 40px;
+}
+
+.let h2,h5,button{
+    padding: 5px;
+}
+
+.let button{
+    padding: 10px;
+    border-radius: 20px;
+    font-weight: 600;
+    border: none;
+}
+
+.other {
+    color: #8e8b8bb3;
+    margin: 20px;
+}
+
+.other h5{
+    font-weight: 100;
+    gap: 20px;
+}
+
+.other h4{
+    color: rgb(220, 223, 226);
+    margin: 10px;
+}
+
+
+.english button {
+    background: black;
+    color: white;
+    padding: 15px;
+    border-radius: 20px;
+    border: 1px solid white;
+    margin: 10px;
+}
+
+.popular {
+    margin: 20px;
+}
+
+.popular h2{
+    color: white;
+    font-weight: 100;
+    font-size: 50px;
+}
+
+.vards {
+    display: flex;
+    margin: 10px;
+    gap: 40px;
+    overflow-x:auto;
+    overflow-y: auto;
+}
+
+.vard img{
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: all 0.3s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+.vard:hover{
+    background-color: #282828;
+     transform: translateY(-4px);
+}
+
+.vard h3 {
+    color: white;
+    font-size: 400;
+    font-weight: 400;
+}
+
+.second{
+    margin-top: 40px;
+    padding: 0 25px;
+}
+
+.fetured{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.fetured h2{
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.fetured h5{
+    color: #b3b3b3;
+    cursor: pointer;
+}
+
+.fetured h5:hover{
+    text-decoration: underline;
+}
+
+.sards{
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.sard{
+    width: 200px;
+    height: 200px;
+    padding: 15px;
+    border-radius: 20px;
+    background: #181818;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sard:hover{
+    background: #282828;
+}
+
+.sard img{
+    width: 20px;
+    height: 20px;
+    border-radius: 8px;
+    display: block;
+}
+
+.sard h2{
+    color: white;
+    font-size: 20px;
+    margin: 12px 0 8px;
+    align-items: center;
+    display: flex;
+}
+
+.sard h4{
+    color: #b3b3b3;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+}
