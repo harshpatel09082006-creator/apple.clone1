@@ -42,12 +42,18 @@ nav a{
 }
 
 .input input{
-    background: rgb(48, 47, 47);
+    background: rgb(41, 41, 43);
     color: rgb(173, 170, 170);
     border: none;
     margin: 20px;
     padding: 20px 5px;
-    border-radius: 10px;
+    border-radius: 9px;
+}
+
+.input:hover{
+    background: rgb(118, 118, 123);
+    color: black;
+    cursor: pointer;
 }
 
 main{
